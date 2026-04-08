@@ -1,17 +1,18 @@
 {
-  "name": "pdf-to-csv",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build"
-  },
-  "dependencies": {
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "pdfjs-dist": "^3.11.174"
-  },
-  "devDependencies": {
-    "vite": "^5.0.0"
-  }
+"name": "pdf-to-csv",
+"version": "1.0.0",
+"private": true,
+"scripts": {
+"dev": "vite",
+"build": "vite build",
+"preview": "vite preview"
+},
+"dependencies": {
+"react": "^18.2.0",
+"react-dom": "^18.2.0",
+"pdfjs-dist": "^3.11.174"
+},
+"devDependencies": {
+"vite": "^5.0.0"
+}
 }
